@@ -23,7 +23,7 @@
                                                                    // legal_formats will be selected from cards.legalities portion of API response
           },
           702:{                                                    //example of cards slice for deck show action.
-            "multiversed":702,
+            "multiversid":702,
             "name":"Feedback",
             "image_url":"http://gatherer.wizards.com/Handlers/Image.ashx?multiverseid=702&type=card"
             "legal_formats":["Commander", "Legacy", "Vintage"]     //used for deck legality check
