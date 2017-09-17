@@ -1,9 +1,9 @@
 # MVP List
 
-1-New Account Creation, login, and demo login
-2-Production README
-3-Hosting on Heroku
-4-Card Search
+1New Account Creation, login, and demo login
+2Production README
+3Hosting on Heroku
+4Card Search
   * Users can search for cards via several parameters
     - Card Name
     - Color
