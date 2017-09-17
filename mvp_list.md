@@ -11,7 +11,9 @@
       + Card Text
       + Format
       + Set
-    * API integration (magicthegathering.io) to support operation
+    * Displays a list of cards which match criteria
+    * Individual Card detail is displayed on selection from results
+    * API integration (magicthegathering.io) for operation
     * Adequate Styling
     * Smooth-Bug-Free Operation
 5. Deck Builder
@@ -19,29 +21,48 @@
     * creates a visual representation of the deck
     * Adequate Styling
     * Smooth, Bug_free Operation.
-6. Format Legality
-    * checks the legality of a deck for a variety of formats.
+6. Deck Index and View
+    * Deck index shows top deck in a variety of categories 
+        + most comments
+        + most recent
+        + most upvotes (bonus)
+    * Deck view presents a list of cards in deck organized by user's choice of:
+        + type (default)
+        + Converted Mana Cost
+    * Adequate Styling
+    * Bug-Free, smooth operation
+7. Comments
+    * Registered users can leave comments to decks in deck view.
+    * Comments are displayed in deck view.
+    * Adequate Styling
+    * Smooth, bug-free adding and displaying of comments
+
+## Bonus
+8. View Card in popup when hovering over card in deck view
+9. Core Formats Legality
+    * checks the legality of a deck for formats determined by set inclusion.
       + Standard
       + Modern
       + Legacy
-    * Displays legality information in deck view
+    * Displays legality information in deck view and deck editor
     * Smooth, Bug-free Operation
-7. Comments/Upvotes
-    * Registered users can leave comments and provide upvotes to decks in deck view.
-    * Comments and upvotes are displayed in deck view.
-    * Adequate Styling
-    * Smooth, bug-free adding and displaying of comments/upvotes
-
-## Bonus
-8. Deck Analytics
+10. Deck Analytics
     * Color
     * Converted Mana Cost
-9. Additional Format Legality
+    * Styling
+    * Bug-Free operation
+11. Additional Format Legality
     * Pauper
-        + Only allow cards printed with rarity "Common"
+        + Only allow cards which have been printed with rarity "Common"
     * Vintage
-        + Accounts for cards which are restricted (only 1 copy allowed)
+        + Accounts for cards which have legality "Restricted" (only 1 copy allowed)
     * Commander
         + Decks have 1 commander and all cards in deck must have only Color Identities which that commander has
         + Only 1 copy of any card except basic lands
-10. Card and deck pricing information
+12. Drag and Drop functionality in deck builder
+13. Deck Goldfishing
+    * Gives users a place to test decks' functionality
+        - Generates a randomized collection of cards based on deck contents.
+        - Produces a sample hand
+        - Lets players draw cards
+        - Gives users a virtual gameboard to "play" cards
