@@ -15,7 +15,7 @@
             "text":"Flash\nFlying, vigilance\nWhen Archangel Avacyn enters the battlefield, creatures you control gain indestructible until end of turn.\nWhen a non-Angel creature you control dies, transform Archangel Avacyn at the beginning of the next upkeep.",
             "power":"4",                                           // Only cards with type "Creature" have power and toughness.
             "toughness":"4",                                       // Power/toughness can be used for display and search queries. They are strings instead of numbers as some cards have dynamic values (ex: 1+*)
-            "loyalty":null                                         // Only cards with type "Planeswalker" have this
+            "loyalty":null                                         // Only cards with type "Planeswalker" have loyalty
             "layout":"double-faced",                               // Double-faced cards will need different visual settings than single faced (ability to flip the card to see the back)
             "imageUrl":"http://gatherer.wizards.com/Handlers/Image.ashx?multiverseid=409741&type=card",
             "printings":["SOI"]                                    // Printings will be used for format legality. Some cards are reprinted in multiple sets.
@@ -26,7 +26,7 @@
             "multiversed":702,
             "name":"Feedback",
             "image_url":"http://gatherer.wizards.com/Handlers/Image.ashx?multiverseid=702&type=card"
-            "legal_formats":["Commander", "Legacy", "Vintage"]
+            "legal_formats":["Commander", "Legacy", "Vintage"]     //used for deck legality check
           },
           
         },
@@ -49,6 +49,7 @@
             "upvotes":27,
             "created_on":<Date>
           },
+          3: {...},
         },
         comments: {
           1: {
