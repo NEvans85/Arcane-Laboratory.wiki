@@ -8,11 +8,12 @@
             "name":"Archangel Avacyn",                             // Card name
             "names":["Archangel Avacyn", "Avacyn, the Purifier"],  // Double-sided cards have 2 names
             "manaCost":"{3}{W}{W}",                                
-            "colors":["White"],                                   // Array of all the colors which need be used to cast the card.
+            "colors":["White"],                                   // Array of all the colors the card is
             "type":"Legendary Creature — Angel",                   // Full type used for display
             "rarity":"Mythic Rare",                                // Some formats limit the rarirty of cards, this field will be used to check legality of cards in those formats
             "set":"SOI",                                           // Set is used for display this is different than printings.
             "text":"Flash\nFlying, vigilance\nWhen Archangel Avacyn enters the battlefield, creatures you control gain indestructible until end of turn.\nWhen a non-Angel creature you control dies, transform Archangel Avacyn at the beginning of the next upkeep.",
+            "flavor":null,
             "power":"4",                                           // Only cards with type "Creature" have power and toughness.
             "toughness":"4",                                       // Power/toughness can be used for display and search queries. They are strings instead of numbers as some cards have dynamic values (ex: 1+*)
             "loyalty":null                                         // Only cards with type "Planeswalker" have loyalty
@@ -44,10 +45,11 @@
           },
           2: {                                                     // Example of deck slice for deck index action 
             "id":2,
-            "title":"Dinosaur Ramp"
+            "title":"Dinosaur Ramp",
             "creator_id":4,
             "upvotes":27,
-            "created_on":<Date>
+            "created_on":<Date>,
+            "comments":30
           },
           3: {...},
         },
