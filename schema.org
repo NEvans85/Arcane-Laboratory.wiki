@@ -15,7 +15,7 @@
 
 |column name|data type|details|
 |id|integer|not null, primary key|
-|creator_id|integer|not null, indexed|
+|creator_id|integer|not null, indexed, foreign key(users)|
 |title|string|not null|
 |description|text|default=""|
 |mainboard|string|serialized POJO|
@@ -23,4 +23,34 @@
 |created_at|datetime|automated by Rails|
 |updated_at|datetime|automated by Rails|
 
-** comment
+** comments
+
+|column name|data type|details|
+|id|integer|not null, primary key|
+|author_id|integer|not_null, foreign key(users), indexed|
+|deck_id|integer|not_null, foreign_key(decks), indexed|
+|comment_id|integer|foreign key(self), indexed|
+|body|text|nt null|
+|created_at|datetime|automated by Rails|
+|updated_at|datetime|automated by Rails|
+
+** cards
+
+|column name|data type|details|
+|id|integer|not null, primary key|
+|multiverse_id|integer|not null, indexed, unique|
+|name|string|not null|
+|mana_cost|string||
+|colors|string|serialized array|
+|type|string|not null|
+|rarity|string|not null, included in ["Common", "Uncommon", "Rare", "Mythic Rare", "Basic Land", "Special"]|
+|set|string|not null|
+|text|text||
+|flavor|text||
+|power|string|Only for type Creature|
+|toughness|string|Only for type Creature|
+|loyalty|string|Only for type Planeswalker|
+|layout|string|not null, included in ["normal", "double-faced"]|
+|image_url|string|not_null|
+|printings|string|not null, serialized array|
+|legal_formats|string|not null, serialized array|
