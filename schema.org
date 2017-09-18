@@ -1,0 +1,24 @@
+* Schema
+
+** users
+
+|column name|data type|details|
+|id|integer|not null, primary key|
+|username|string|not null, indexed, unique|
+|email|string|not null, indexed, unique|
+|password_digest|string|not null|
+|session_token|string|not null, indexed, unique|
+|created_at|datetime|automated by Rails|
+|updated_at|datetime|automated by Rails|
+
+** decks
+
+|column name|data type|details|
+|id|integer|not null, primary key|
+|creator_id|integer|not null, indexed|
+|title|string|not null|
+|description|text|default=""|
+|mainboard|string|serialized POJO|
+|upvotes|integer|default=0|
+|created_at|datetime|automated by Rails|
+|updated_at|datetime|automated by Rails|
