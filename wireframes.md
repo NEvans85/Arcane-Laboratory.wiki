@@ -1,7 +1,5 @@
 # Wireframes
 
-I am uncertain if links will work for anyone besides myself
-
 + [Landing Page Mockup](https://www.draw.io/#HNEvans85%2FManaStack_clone%2Fmaster%2Fproposal_assets%2Fwireframes%2Flanding_page.xml)
 + [Home Page](https://www.draw.io/#HNEvans85%2FManaStack_clone%2Fmaster%2Fproposal_assets%2Fwireframes%2Fhome_page.xml)
 + [Card Search](https://www.draw.io/#HNEvans85%2FManaStack_clone%2Fmaster%2Fproposal_assets%2Fwireframes%2Fcard_search_page.xml)
