@@ -54,3 +54,5 @@
 |image_url|string|not_null|
 |printings|string|not null, serialized array|
 |legal_formats|string|not null, serialized array|
+|created_at|datetime|automated by Rails|
+|updated_at|datetime|automated by Rails|
