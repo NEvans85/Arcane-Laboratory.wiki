@@ -22,3 +22,5 @@
 |upvotes|integer|default=0|
 |created_at|datetime|automated by Rails|
 |updated_at|datetime|automated by Rails|
+
+** comment
