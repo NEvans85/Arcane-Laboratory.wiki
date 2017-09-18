@@ -55,6 +55,7 @@
 |printings|string|not null, serialized array|
 |legal_formats|string|not null, serialized array|
 |created_at|datetime|automated by Rails|
+<<<<<<< HEAD
 |updated_at|datetime|automated by Rails|
 
 ** news
@@ -65,3 +66,6 @@
 |body|text|not null|
 |created_at|datetime|automated by Rails|
 |updated_at|datetime|automated by Rails|
+=======
+|updated_at|datetime|automated by Rails|
+>>>>>>> 1952b8de9715e4d33d0278d35dcc16e1e73c6339
