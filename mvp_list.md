@@ -22,7 +22,8 @@
     * Adequate Styling
     * Smooth, Bug_free Operation.
 6. Deck Index and View
-    * Deck index shows all decks
+    * Deck index shows "top" decks for each format
+      - "top" determined by upvotes
     * Deck view presents a list of cards in deck organized card type
     * Adequate Seeding for Proof of Concept
     * Adequate Styling
