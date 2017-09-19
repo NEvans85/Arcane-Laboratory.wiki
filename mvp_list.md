@@ -18,17 +18,12 @@
     * Smooth-Bug-Free Operation
 5. Deck Builder
     * Utilizes Card Search Functionality to allow users to find then add cards for their deck
-    * creates a visual representation of the deck
+    * creates a sorted, text-based representation of the deck (potentially share elements with deck view)
     * Adequate Styling
     * Smooth, Bug_free Operation.
 6. Deck Index and View
-    * Deck index shows top deck in a variety of categories 
-        + most comments
-        + most recent
-        + most upvotes (bonus)
-    * Deck view presents a list of cards in deck organized by user's choice of:
-        + type (default)
-        + Converted Mana Cost
+    * Deck index shows all decks
+    * Deck view presents a list of cards in deck organized card type
     * Adequate Seeding for Proof of Concept
     * Adequate Styling
     * Bug-Free, smooth operation
@@ -41,6 +36,11 @@
 
 ## Bonus
 8. View Card in popup when hovering over card in deck view
+9. Improve deck index
+    - Deck index shows top deck in a variety of categories 
+        + most comments
+        + most recent
+        + most upvotes (bonus)
 9. User Profile Page
     * Provides list and statistics for user activity
       + decks posted
