@@ -13,10 +13,7 @@
 
 ### comments
 * POST /api/decks/:id/comments - adds a comment to a deck
-
-### news
-* GET /api/news - returns all new articles (sorted by updated_at DESC)
-* GET /api/news/:id - returns the data from a single news entity
+* GET /api/decks/:id/comments - retrieves all comments for a deck
 
 ### cards
 * POST /api/cards - saves a card to the database
