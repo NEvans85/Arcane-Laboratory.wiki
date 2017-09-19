@@ -19,7 +19,6 @@
 |title|string|not null|
 |description|text|default=""|
 |format|text|default='casual', included in ['standard', 'modern', 'legacy', 'casual']|
-|mainboard|string|serialized POJO|
 |upvotes|integer|default=0|
 |created_at|datetime|automated by Rails|
 |updated_at|datetime|automated by Rails|
@@ -54,6 +53,13 @@
 |image_url|string|not_null|
 |created_at|datetime|automated by Rails|
 |updated_at|datetime|automated by Rails|
+
+** deck_cards
+
+|column name|data type|details|
+|id|integer|not null, primary key|
+|deck_id|integer|not null, indexed, foreign key|
+|card_id|string|not null, indexed, foreign key|
 
 ** colors
 
