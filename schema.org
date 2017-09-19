@@ -37,11 +37,10 @@
 ** cards
 
 |column name|data type|details|
-|id|integer|not null, primary key|
+|id|string|not null, primary key, assigned by API (hash of universally identifying parameters)|
 |multiverse_id|integer|not null, indexed, unique|
-|name|string|not null|
+|name|string|not null, indexed|
 |mana_cost|string||
-|colors|string|serialized array|
 |type|string|not null|
 |rarity|string|not null, included in ["Common", "Uncommon", "Rare", "Mythic Rare", "Basic Land", "Special"]|
 |set|string|not null|
@@ -52,8 +51,33 @@
 |loyalty|string|Only for type Planeswalker|
 |layout|string|not null, included in ["normal", "double-faced"]|
 |image_url|string|not_null|
-|printings|string|not null, serialized array|
-|legal_formats|string|not null, serialized array|
 |created_at|datetime|automated by Rails|
 |updated_at|datetime|automated by Rails|
 
+** colors
+
+|column name|data type|details|
+|id|integer|not null, primary key|
+|name|string|not null, included in ["white", "blue", "green", "black", "red"]|
+|symbol|string|not null, included in ["{W}", "{U}", "{G}", "{B}", "{R}"|
+
+** card_colors
+
+|column name|data type|details|
+|id|integer|not null, primary key|
+|card_id|string|not_null, indexed|
+|color_id|integer|not null, indexed|
+
+** sets
+
+|column name|data type|details|
+|id|integer|not null, primary key|
+|name|string|not null|
+|code|string|not_null|
+
+** card_printings
+
+|column name|data type|details|
+|id|integer|not null, primary key|
+|card_id|string|not_null, indexed|
+|set_id|integer|not null, indexed|
