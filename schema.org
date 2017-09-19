@@ -18,6 +18,7 @@
 |creator_id|integer|not null, indexed, foreign key(users)|
 |title|string|not null|
 |description|text|default=""|
+|format|text|default='casual', included in ['standard', 'modern', 'legacy', 'casual']|
 |mainboard|string|serialized POJO|
 |upvotes|integer|default=0|
 |created_at|datetime|automated by Rails|
