@@ -75,7 +75,7 @@
 |card_id|string|not_null, indexed|
 |color_id|integer|not null, indexed|
 
-** sets
+** expansions
 
 |column name|data type|details|
 |id|integer|not null, primary key|
