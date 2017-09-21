@@ -2,7 +2,7 @@ Welcome to the ManaStack_clone wiki!
 
 #ManaStack_Clone Proposal
 
-[ManaStack_Clone Heroku] (hosting coming soon)
+[ManaStack_Clone Heroku](https://arcane-laboratory.herokuapp.com)
 
 + [MVP_List](mvp_list)
 + [Schema](schema)
