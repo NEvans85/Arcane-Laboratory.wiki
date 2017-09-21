@@ -22,11 +22,10 @@
 * GET /api/cards/:id - returns a single card(if id not in db/fetch from magicthegahtering.io API)
 ## Frontend Routes
 
-* / - landing page
-* /home
+* / - landing page if not logged in / deck index if logged in
 * /signin
 * /signup
-* /decks - deck search
+* /users/:userId/decks - user deck index
 * /decks/:deckId - deck view
 * /decks/:deckId/edit - deck editor
 * /cards - card lookup
