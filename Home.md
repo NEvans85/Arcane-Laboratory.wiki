@@ -1,8 +1,8 @@
-Welcome to the ManaStack_clone wiki!
+Welcome to the Arcane Laboratory wiki!
 
-#ManaStack_Clone Proposal
+#Arcane Laboratory Proposal
 
-[ManaStack_Clone Heroku](https://arcane-laboratory.herokuapp.com)
+[Arcane Laboratory Heroku](https://arcane-laboratory.herokuapp.com)
 
 + [MVP_List](mvp_list)
 + [Schema](schema)
